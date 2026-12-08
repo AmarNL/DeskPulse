@@ -1,5 +1,7 @@
 # DeskPulse
 
+> **Guide & Preview:** [amarnl.github.io/guides/deskpulse.html](https://amarnl.github.io/guides/deskpulse.html) · **Hub:** [amarnl.github.io](https://amarnl.github.io/)
+
 > **Status:** v0.1.0 (Working)
 
 Lightweight terminal dashboard for CPU utilization, disk usage, network info, host TCP latency, and system/coding-session uptime — built with Python 3.12 stdlib.
